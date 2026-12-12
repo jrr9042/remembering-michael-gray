@@ -1,0 +1,4 @@
+.DS_Store
+__pycache__/
+# Full-resolution photos with GPS/camera metadata: kept locally, not published
+originals/
